@@ -1,0 +1,23 @@
+# Java compiled files
+*.class
+
+# Maven build folders
+target/
+
+# VS Code settings
+.vscode/
+
+# Database credentials
+db.properties
+
+# ZIP files
+*.zip
+
+# Logs
+*.log
+
+# Tomcat
+apache-tomcat-*/
+
+# Personal documents
+*.docx
